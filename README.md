@@ -1,6 +1,6 @@
 # Early Warning System for Student Churn: A Data-Driven Approach
 
-**Author**: Nisarg Patel  
+**Author**: Nisarg Patel
 **Date**: 6th January 2026
 
 ## Executive Summary
@@ -16,15 +16,27 @@ Built an Early Warning System for an Online University that identifies at-risk s
 - **Machine Learning**: Random Forest Classifier, Scikit-Learn.
 - **Visualizations**: Matplotlib/Seaborn.
 
+## Visualizations
+
+### Feature Importance
+![Feature Importance](visualizations/Feature%20Importance.png)
+
+### Average Weekly Clicks
+![Average Weekly Clicks](visualizations/Average%20Weekly%20Clicks.png)
+
+### Distribution of At-Risk Students
+![Distribution of At-risk students](visualizations/Distribution%20of%20At-risk%20students.png)
+
+### Correlation Analysis
+![Correlation Analysis](visualizations/Correlation%20Analysis.png)
+
 ## Dataset
-The dataset used in this project is the Open University Learning Analytics Dataset (OULAD).
-You can download it here: [OULAD Dataset](https://analyse.kmi.open.ac.uk/open-dataset)
+The dataset used in this project is the Open University Learning Analytics Dataset (OULAD). You can download it here: [OULAD Dataset](https://analyse.kmi.open.ac.uk/open-dataset)
 
 ## Project Structure
 - **/data**: Contains the dataset files (OULAD) - Empty for now, download the dataset from the provided link and place it here.
 - **/notebooks**: Interactive Jupyter notebook (`Education.ipynb`) containing the analysis and modeling.
 - **/visualizations**: Exported charts and graphs (Feature Importance, Week 0 Gap, Confusion Matrix).
-
 
 ## How to Run
 1. Install dependencies:
